@@ -1,0 +1,9 @@
+2025-11-14 17:49:27.455 [info] 
+
+
+
+
+2025-11-14 17:49:27.473 [info] Extension host agent started.
+2025-11-14 17:49:28.874 [info] [127.0.0.1][1f072c2b][ManagementConnection] New connection established.
+2025-11-14 17:49:28.896 [info] [127.0.0.1][ac79cd40][ExtensionHostConnection] New connection established.
+2025-11-14 17:49:30.441 [info] [127.0.0.1][ac79cd40][ExtensionHostConnection] <1225> Launched Extension Host Process.

@@ -1,0 +1,6 @@
+2025-11-13 23:07:00.521 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "3"
+
+2025-11-13 23:07:00.521 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "1"
+
+2025-11-13 23:07:00.522 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "2"
+

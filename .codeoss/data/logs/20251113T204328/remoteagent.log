@@ -1,0 +1,20 @@
+2025-11-13 20:43:28.779 [info] 
+
+
+
+
+2025-11-13 20:43:28.799 [info] Extension host agent started.
+2025-11-13 20:43:28.832 [info] Started initializing default profile extensions in extensions installation folder. file:///home/student_04_6e211b3f1bf8/.codeoss/extensions
+2025-11-13 20:43:28.861 [info] Completed initializing default profile extensions in extensions installation folder. file:///home/student_04_6e211b3f1bf8/.codeoss/extensions
+2025-11-13 20:43:30.276 [info] [127.0.0.1][fc7ea3c5][ManagementConnection] New connection established.
+2025-11-13 20:43:30.311 [info] [127.0.0.1][f2b6e2b4][ExtensionHostConnection] New connection established.
+2025-11-13 20:43:32.649 [info] [127.0.0.1][f2b6e2b4][ExtensionHostConnection] <1242> Launched Extension Host Process.
+2025-11-13 21:01:20.284 [info] [127.0.0.1][fc7ea3c5][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2025-11-13 21:01:20.493 [info] [127.0.0.1][f2b6e2b4][ExtensionHostConnection] <1242> Extension Host Process exited with code: 0, signal: null.
+2025-11-13 21:02:11.559 [info] [127.0.0.1][98597185][ManagementConnection] New connection established.
+2025-11-13 21:02:11.571 [info] [127.0.0.1][1a8e6650][ExtensionHostConnection] New connection established.
+2025-11-13 21:02:11.576 [info] [127.0.0.1][1a8e6650][ExtensionHostConnection] <1402> Launched Extension Host Process.
+2025-11-13 22:07:27.973 [info] [127.0.0.1][98597185][ManagementConnection] The client has reconnected.
+2025-11-13 22:07:28.090 [info] [127.0.0.1][1a8e6650][ExtensionHostConnection] The client has reconnected.
+2025-11-13 22:11:36.271 [info] [127.0.0.1][1a8e6650][ExtensionHostConnection] The client has reconnected.
+2025-11-13 22:11:52.231 [info] [127.0.0.1][98597185][ManagementConnection] The client has reconnected.

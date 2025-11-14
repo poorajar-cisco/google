@@ -1,0 +1,77 @@
+2025-11-13 23:06:44.539 [info] [main] Log level: Info
+2025-11-13 23:06:44.539 [info] [main] Validating found git in: "git"
+2025-11-13 23:06:44.539 [info] [main] Using git "2.43.0" from "git"
+2025-11-13 23:06:44.539 [info] [Model][doInitialScan] Initial repository scan started
+2025-11-13 23:06:44.539 [info] > git rev-parse --show-toplevel [118ms]
+2025-11-13 23:06:44.539 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-13 23:06:44.539 [info] > git rev-parse --show-toplevel [209ms]
+2025-11-13 23:06:49.233 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [4668ms]
+2025-11-13 23:06:49.281 [info] [Model][openRepository] Opened repository (path): /home/student_04_6e211b3f1bf8/google-agents-for-impact
+2025-11-13 23:06:49.281 [info] [Model][openRepository] Opened repository (real path): /home/student_04_6e211b3f1bf8/google-agents-for-impact
+2025-11-13 23:06:49.281 [info] [Model][openRepository] Opened repository (kind): repository
+2025-11-13 23:06:49.724 [info] > git config --get commit.template [408ms]
+2025-11-13 23:06:49.730 [info] > git rev-parse --show-toplevel [66ms]
+2025-11-13 23:06:49.730 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-13 23:06:50.193 [info] > git rev-parse --show-toplevel [434ms]
+2025-11-13 23:06:50.194 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-13 23:06:50.194 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [453ms]
+2025-11-13 23:06:50.207 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/student_04_6e211b3f1bf8/google-agents-for-impact/.git/refs/remotes/origin/main'
+2025-11-13 23:06:50.226 [info] > git check-ignore -v -z --stdin [5ms]
+2025-11-13 23:06:50.244 [info] > git rev-parse refs/remotes/origin/main [36ms]
+2025-11-13 23:06:50.258 [info] > git rev-parse --show-toplevel [56ms]
+2025-11-13 23:06:50.258 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-13 23:06:50.272 [info] > git rev-parse --show-toplevel [8ms]
+2025-11-13 23:06:50.272 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-13 23:06:50.273 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [17ms]
+2025-11-13 23:06:50.302 [info] > git rev-parse --show-toplevel [22ms]
+2025-11-13 23:06:50.302 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-13 23:06:50.309 [info] > git rev-parse --show-toplevel [2ms]
+2025-11-13 23:06:50.309 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-13 23:06:50.316 [info] > git rev-parse --show-toplevel [3ms]
+2025-11-13 23:06:50.316 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-13 23:06:50.323 [info] > git rev-parse --show-toplevel [2ms]
+2025-11-13 23:06:50.323 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-13 23:06:50.329 [info] > git rev-parse --show-toplevel [2ms]
+2025-11-13 23:06:50.329 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-13 23:06:50.335 [info] > git rev-parse --show-toplevel [2ms]
+2025-11-13 23:06:50.335 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-13 23:06:50.341 [info] > git rev-parse --show-toplevel [2ms]
+2025-11-13 23:06:50.341 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-13 23:06:50.348 [info] > git rev-parse --show-toplevel [2ms]
+2025-11-13 23:06:50.348 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-13 23:06:50.376 [info] > git rev-parse --show-toplevel [6ms]
+2025-11-13 23:06:50.376 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-13 23:06:50.377 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2025-11-13 23:06:50.405 [info] > git status -z -uall [156ms]
+2025-11-13 23:06:50.501 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [53ms]
+2025-11-13 23:06:50.516 [info] > git config --get --local branch.main.vscode-merge-base [7ms]
+2025-11-13 23:06:50.523 [info] > git config --get commit.template [61ms]
+2025-11-13 23:06:50.525 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/origin/main refs/remotes/origin/main [2ms]
+2025-11-13 23:06:50.550 [info] > git merge-base refs/heads/main refs/remotes/origin/main [17ms]
+2025-11-13 23:06:50.559 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [13ms]
+2025-11-13 23:06:50.576 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/student_04_6e211b3f1bf8/google-agents-for-impact/.git/refs/remotes/origin/main'
+2025-11-13 23:06:50.602 [info] > git diff --name-status -z --diff-filter=ADMR 2050c15f9804b6afcead0097771d3f7c0ab3c946...refs/remotes/origin/main [44ms]
+2025-11-13 23:06:50.714 [info] > git rev-parse refs/remotes/origin/main [138ms]
+2025-11-13 23:06:50.768 [info] > git show --textconv :challlenge-medical-diet-navigator/food-agent/app/bq_agent.py [129ms]
+2025-11-13 23:06:50.771 [info] > git status -z -uall [43ms]
+2025-11-13 23:06:50.771 [info] > git ls-files --stage -- challlenge-medical-diet-navigator/food-agent/app/bq_agent.py [124ms]
+2025-11-13 23:06:50.814 [info] > git cat-file -s 457fdea100317f21cba4e45ed555cbe441c69008 [23ms]
+2025-11-13 23:06:50.815 [info] > git rev-parse --show-toplevel [49ms]
+2025-11-13 23:06:50.815 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-13 23:06:50.815 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [70ms]
+2025-11-13 23:06:51.305 [info] > git blame --root --incremental 2050c15f9804b6afcead0097771d3f7c0ab3c946 -- challlenge-medical-diet-navigator/food-agent/app/bq_agent.py [3ms]

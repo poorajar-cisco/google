@@ -1,0 +1,296 @@
+2025-11-13 21:18:38.292 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "23"
+
+2025-11-13 21:20:24.230 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 31 textDocument/hover HoverParams(text_document=TextDocumentIdentifier(uri='file:///home/student_04_6e211b3f1bf8/adk_multiagent_systems/workflow_agents/agent.py'), position=9:8, work_done_token=None)
+Traceback (most recent call last):
+  File "/google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+                                ^^^^^^^^^^^^^^^
+  File "/google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/lib/jedilsp/jedi_language_server/server.py", line 402, in hover
+    hover_text = jedi_utils.hover_text(
+                 ^^^^^^^^^^^^^^^^^^^^^^
+  File "/google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/lib/jedilsp/jedi_language_server/jedi_utils.py", line 657, in hover_text
+    if _hover_ignore(name, initialization_options):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/lib/jedilsp/jedi_language_server/jedi_utils.py", line 638, in _hover_ignore
+    ignore_type: HoverDisableOptions = getattr(
+                                       ^^^^^^^^
+AttributeError: 'HoverDisable' object has no attribute 'namespace_'
+
+2025-11-13 21:20:24.234 [info] [Error - 9:20:24 PM] Request textDocument/hover failed.
+2025-11-13 21:20:24.234 [info]   Message: AttributeError: 'HoverDisable' object has no attribute 'namespace_'
+  Code: -32603 
+[object Object]
+2025-11-13 21:32:10.114 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "134"
+
+2025-11-13 21:32:12.964 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "135"
+
+2025-11-13 21:32:12.966 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "137"
+
+2025-11-13 21:32:15.838 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "136"
+
+2025-11-13 21:32:15.884 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "138"
+
+2025-11-13 21:32:15.886 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "140"
+
+2025-11-13 21:32:18.685 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "139"
+
+2025-11-13 21:32:18.735 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "144"
+
+2025-11-13 21:33:03.352 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "159"
+
+2025-11-13 21:33:03.354 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "158"
+
+2025-11-13 21:33:03.365 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "160"
+
+2025-11-13 21:33:03.367 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "161"
+
+2025-11-13 21:33:11.117 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "167"
+
+2025-11-13 21:33:11.385 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "170"
+
+2025-11-13 21:33:11.385 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "168"
+
+2025-11-13 21:33:11.404 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "171"
+
+2025-11-13 21:33:11.405 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "169"
+
+2025-11-13 21:33:11.411 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "172"
+
+2025-11-13 21:38:11.299 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "195"
+WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "194"
+
+2025-11-13 21:40:36.472 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "213"
+
+2025-11-13 21:42:59.863 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "227"
+
+2025-11-13 21:42:59.864 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "226"
+
+2025-11-13 21:47:13.859 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "259"
+
+2025-11-13 21:48:43.366 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "298"
+
+2025-11-13 21:49:30.699 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "309"
+
+2025-11-13 21:49:32.598 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "312"
+
+2025-11-13 21:49:36.327 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "320"
+
+2025-11-13 21:49:41.653 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "329"
+
+2025-11-13 21:50:02.675 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "353"
+
+2025-11-13 21:50:27.397 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "396"
+
+2025-11-13 21:50:33.507 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "404"
+
+2025-11-13 21:50:36.496 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "410"
+
+2025-11-13 21:50:38.813 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "416"
+
+2025-11-13 21:50:48.198 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "433"
+
+2025-11-13 21:51:10.800 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "476"
+
+2025-11-13 21:51:31.917 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "519"
+
+2025-11-13 21:52:14.182 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "580"
+
+2025-11-13 21:52:25.997 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "602"
+
+2025-11-13 21:52:31.453 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "617"
+
+2025-11-13 21:52:41.094 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "632"
+
+2025-11-13 21:55:13.207 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "666"
+
+2025-11-13 21:55:13.225 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "667"
+
+2025-11-13 21:55:39.958 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "687"
+
+2025-11-13 21:57:06.424 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "779"
+
+2025-11-13 21:57:06.425 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "778"
+
+2025-11-13 21:57:09.326 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "782"
+WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "780"
+
+2025-11-13 21:57:09.326 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "781"
+
+2025-11-13 21:57:09.368 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "783"
+
+2025-11-13 21:57:12.276 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "786"
+
+2025-11-13 21:57:12.277 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "785"
+
+2025-11-13 21:57:12.280 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "784"
+
+2025-11-13 21:57:15.138 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "787"
+
+2025-11-13 21:57:15.189 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "789"
+
+2025-11-13 21:57:15.189 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "790"
+
+2025-11-13 21:57:15.190 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "788"
+
+2025-11-13 21:57:15.231 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "791"
+
+2025-11-13 21:57:18.168 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "795"
+
+2025-11-13 21:57:18.175 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "796"
+
+2025-11-13 21:57:20.854 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "797"
+
+2025-11-13 21:57:45.884 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "816"
+
+2025-11-13 21:58:04.289 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "832"
+
+2025-11-13 21:58:10.088 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "840"
+
+2025-11-13 21:58:43.138 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "900"
+
+2025-11-13 21:58:48.906 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "903"
+
+2025-11-13 21:58:48.908 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "904"
+
+2025-11-13 21:58:48.921 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "905"
+
+2025-11-13 21:58:48.928 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "906"
+
+2025-11-13 21:58:48.930 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "907"
+
+2025-11-13 21:58:48.931 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "908"
+
+2025-11-13 21:58:48.942 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "909"
+
+2025-11-13 21:58:48.946 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "910"
+
+2025-11-13 21:58:48.950 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "911"
+
+2025-11-13 21:58:48.956 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "912"
+
+2025-11-13 21:58:48.962 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "916"
+
+2025-11-13 21:58:48.963 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "913"
+
+2025-11-13 21:59:03.101 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "934"
+
+2025-11-13 21:59:03.111 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "935"
+
+2025-11-13 21:59:03.112 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "936"
+
+2025-11-13 21:59:03.114 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "937"
+
+2025-11-13 21:59:03.156 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "939"
+
+2025-11-13 21:59:03.159 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "933"
+
+2025-11-13 21:59:03.168 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "940"
+
+2025-11-13 21:59:06.399 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "941"
+
+2025-11-13 21:59:06.401 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "944"
+
+2025-11-13 21:59:06.403 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "942"
+
+2025-11-13 21:59:06.415 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "943"
+
+2025-11-13 21:59:06.447 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "948"
+
+2025-11-13 21:59:06.476 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "949"
+
+2025-11-13 21:59:06.481 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "945"
+
+2025-11-13 21:59:09.500 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "951"
+
+2025-11-13 21:59:12.526 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "954"
+
+2025-11-13 21:59:12.556 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "956"
+
+2025-11-13 21:59:12.558 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "957"
+
+2025-11-13 21:59:12.560 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "952"
+
+2025-11-13 21:59:12.566 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "959"
+
+2025-11-13 21:59:12.567 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "958"
+
+2025-11-13 21:59:12.570 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "953"
+
+2025-11-13 21:59:12.579 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "955"
+
+2025-11-13 21:59:12.588 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "963"
+
+2025-11-13 21:59:39.972 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "1007"
+
+2025-11-13 21:59:40.031 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "1011"
+
+2025-11-13 21:59:40.034 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "1012"
+
+2025-11-13 21:59:40.036 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "1009"
+
+2025-11-13 22:01:04.232 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "1036"
+
+2025-11-13 22:01:04.233 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "1035"
+
+2025-11-13 22:01:04.290 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "1038"
+
+2025-11-13 22:01:04.291 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "1037"
+
+2025-11-13 22:01:04.298 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "1039"
+
+2025-11-13 22:01:04.351 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "1042"
+
+2025-11-13 22:01:26.737 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "1056"
+
+2025-11-13 22:01:26.793 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "1057"
+
+2025-11-13 22:05:22.873 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "1090"
+
+2025-11-13 22:05:30.947 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "1096"
+
+2025-11-13 22:05:34.424 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "1097"
+
+2025-11-13 22:05:37.863 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "1098"
+
+2025-11-13 22:05:40.685 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "1099"
+
+2025-11-13 22:05:40.692 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "1100"
+
+2025-11-13 22:05:43.600 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "1103"
+
+2025-11-13 22:05:43.604 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "1101"
+
+2025-11-13 22:05:46.391 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "1105"
+
+2025-11-13 22:05:46.391 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "1104"
+
+2025-11-13 22:05:46.394 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "1102"
+
+2025-11-13 22:05:49.245 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "1109"
+
+2025-11-13 22:05:49.249 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "1106"
+
+2025-11-13 22:05:52.036 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "1111"
+
+2025-11-13 22:05:52.037 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "1110"
+
+2025-11-13 22:05:52.039 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "1108"
+
+2025-11-13 22:05:54.860 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "1107"
+
+2025-11-13 22:05:54.935 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "1112"
+
+2025-11-13 22:05:54.941 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "1115"
+
+2025-11-13 22:05:54.952 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "1114"
+
+2025-11-13 22:05:54.952 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "1116"
+
+2025-11-13 22:05:54.953 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "1113"
+
+2025-11-13 22:06:09.134 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "1127"
+
+2025-11-13 22:06:11.939 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "1130"
+

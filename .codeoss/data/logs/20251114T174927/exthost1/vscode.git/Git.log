@@ -1,0 +1,109 @@
+2025-11-14 17:49:33.503 [info] [main] Log level: Info
+2025-11-14 17:49:33.503 [info] [main] Validating found git in: "git"
+2025-11-14 17:49:33.503 [info] [main] Using git "2.43.0" from "git"
+2025-11-14 17:49:33.503 [info] [Model][doInitialScan] Initial repository scan started
+2025-11-14 17:49:33.504 [info] > git rev-parse --show-toplevel [10ms]
+2025-11-14 17:49:33.504 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-14 17:49:33.504 [info] > git rev-parse --show-toplevel [4ms]
+2025-11-14 17:49:33.504 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-14 17:49:33.504 [info] > git rev-parse --show-toplevel [4ms]
+2025-11-14 17:49:33.504 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-14 17:49:33.504 [info] > git rev-parse --show-toplevel [4ms]
+2025-11-14 17:49:33.504 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-14 17:49:33.504 [info] > git rev-parse --show-toplevel [3ms]
+2025-11-14 17:49:33.504 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-14 17:49:33.504 [info] > git rev-parse --show-toplevel [3ms]
+2025-11-14 17:49:33.504 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-14 17:49:33.504 [info] > git rev-parse --show-toplevel [3ms]
+2025-11-14 17:49:33.504 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-14 17:49:33.504 [info] > git rev-parse --show-toplevel [3ms]
+2025-11-14 17:49:33.504 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-14 17:49:33.504 [info] > git rev-parse --show-toplevel [5ms]
+2025-11-14 17:49:33.504 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-14 17:49:33.504 [info] > git rev-parse --show-toplevel [8ms]
+2025-11-14 17:49:33.504 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-14 17:49:33.504 [info] > git rev-parse --show-toplevel [39ms]
+2025-11-14 17:49:33.504 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-14 17:49:33.518 [info] > git rev-parse --show-toplevel [4ms]
+2025-11-14 17:49:33.518 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-14 17:49:33.537 [info] > git rev-parse --show-toplevel [7ms]
+2025-11-14 17:49:33.537 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-14 17:49:33.547 [info] > git rev-parse --show-toplevel [3ms]
+2025-11-14 17:49:33.547 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-14 17:49:33.626 [info] > git rev-parse --show-toplevel [71ms]
+2025-11-14 17:49:33.664 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [28ms]
+2025-11-14 17:49:33.710 [info] [Model][openRepository] Opened repository (path): /home/student_04_6e211b3f1bf8/google-agents-for-impact
+2025-11-14 17:49:33.710 [info] [Model][openRepository] Opened repository (real path): /home/student_04_6e211b3f1bf8/google-agents-for-impact
+2025-11-14 17:49:33.710 [info] [Model][openRepository] Opened repository (kind): repository
+2025-11-14 17:49:33.716 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2025-11-14 17:49:33.735 [info] > git config --get commit.template [12ms]
+2025-11-14 17:49:33.832 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [101ms]
+2025-11-14 17:49:33.839 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/student_04_6e211b3f1bf8/google-agents-for-impact/.git/refs/remotes/origin/main'
+2025-11-14 17:49:33.841 [info] > git rev-parse refs/remotes/origin/main [3ms]
+2025-11-14 17:49:33.860 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]
+2025-11-14 17:49:34.090 [info] > git status -z -uall [241ms]
+2025-11-14 17:49:34.207 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [20ms]
+2025-11-14 17:49:34.219 [info] > git config --get commit.template [13ms]
+2025-11-14 17:49:34.225 [info] > git config --get --local branch.main.vscode-merge-base [10ms]
+2025-11-14 17:49:34.239 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [14ms]
+2025-11-14 17:49:34.253 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/student_04_6e211b3f1bf8/google-agents-for-impact/.git/refs/remotes/origin/main'
+2025-11-14 17:49:34.258 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/origin/main refs/remotes/origin/main [25ms]
+2025-11-14 17:49:34.283 [info] > git rev-parse refs/remotes/origin/main [31ms]
+2025-11-14 17:49:34.331 [info] > git merge-base refs/heads/main refs/remotes/origin/main [54ms]
+2025-11-14 17:49:36.416 [info] > git status -z -uall [2114ms]
+2025-11-14 17:49:36.416 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2091ms]
+2025-11-14 17:49:36.427 [info] > git diff --name-status -z --diff-filter=ADMR 2050c15f9804b6afcead0097771d3f7c0ab3c946...refs/remotes/origin/main [2066ms]
+2025-11-14 17:49:36.446 [info] > git check-ignore -v -z --stdin [23ms]
+2025-11-14 17:49:39.910 [info] > git rev-parse --show-toplevel [100ms]
+2025-11-14 17:49:39.910 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-14 17:49:44.350 [info] > git check-ignore -v -z --stdin [6ms]
+2025-11-14 17:49:45.587 [info] > git check-ignore -v -z --stdin [4ms]
+2025-11-14 17:49:50.238 [info] > git check-ignore -v -z --stdin [12ms]
+2025-11-14 17:49:51.189 [info] > git check-ignore -v -z --stdin [10ms]
+2025-11-14 17:49:53.338 [info] > git show --textconv :challlenge-medical-diet-navigator/food-agent/app/agent.py [164ms]
+2025-11-14 17:49:53.339 [info] > git ls-files --stage -- challlenge-medical-diet-navigator/food-agent/app/agent.py [142ms]
+2025-11-14 17:49:53.512 [info] > git cat-file -s dfce7ff598eef9cb9e2fb9bb9e6999ca2f5baab9 [144ms]
+2025-11-14 17:49:53.519 [info] > git rev-parse --show-toplevel [28ms]
+2025-11-14 17:49:53.519 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-14 17:49:56.842 [info] > git rev-parse --show-toplevel [6ms]
+2025-11-14 17:49:56.842 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-14 17:54:07.297 [info] > git rev-parse --show-toplevel [2ms]
+2025-11-14 17:54:07.309 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [4ms]
+2025-11-14 17:54:07.320 [info] [Model][openRepository] Opened repository (path): /home/student_04_6e211b3f1bf8
+2025-11-14 17:54:07.320 [info] [Model][openRepository] Opened repository (real path): /home/student_04_6e211b3f1bf8
+2025-11-14 17:54:07.320 [info] [Model][openRepository] Opened repository (kind): repository
+2025-11-14 17:54:07.340 [info] [Git][getRemotes] No remotes found in the git config file
+2025-11-14 17:54:07.340 [info] > git config --get commit.template [9ms]
+2025-11-14 17:54:07.341 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [2ms]
+2025-11-14 17:54:07.342 [warning] [Git][getBranch] No such branch: master
+2025-11-14 17:54:07.365 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]
+2025-11-14 17:54:07.454 [info] > git status -z -uall [105ms] (cancelled)
+2025-11-14 17:54:09.405 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [1731ms]
+2025-11-14 17:54:09.406 [warning] [Git][getBranch] No such branch: master
+2025-11-14 17:54:09.408 [error] [GitHistoryProvider][resolveHEADMergeBase] Failed to resolve merge base for master: Error: No such branch: master.
+2025-11-14 17:54:09.587 [info] > git config --get commit.template [208ms]
+2025-11-14 17:54:09.592 [info] > git check-ignore -v -z --stdin [99ms]
+2025-11-14 17:54:09.598 [info] > git check-ignore -v -z --stdin [55ms]
+2025-11-14 17:54:09.636 [info] [Git][getRemotes] No remotes found in the git config file
+2025-11-14 17:54:09.648 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [9ms]
+2025-11-14 17:54:09.648 [warning] [Git][getBranch] No such branch: master
+2025-11-14 17:54:09.712 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [12ms]
+2025-11-14 17:54:09.927 [info] > git status -z -uall [254ms] (cancelled)
+2025-11-14 17:54:49.712 [info] > git check-ignore -v -z --stdin [2ms]

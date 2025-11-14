@@ -1,0 +1,38 @@
+2025-11-13 23:08:28.557 [warning] Dir "/home/student_04_6e211b3f1bf8/.pixi/envs" is not watchable (directory does not exist)
+2025-11-13 23:08:28.558 [info] Python interpreter path: /bin/python
+2025-11-13 23:08:28.599 [info] > pyenv which python
+2025-11-13 23:08:28.601 [info] cwd: .
+2025-11-13 23:08:35.199 [info] Starting Jedi language server for student_04_6e211b3f1bf8.
+2025-11-13 23:10:34.284 [info] Discover tests for workspace name: student_04_6e211b3f1bf8 - uri: /home/student_04_6e211b3f1bf8/google-agents-for-impact/challlenge-medical-diet-navigator/food-agent/app/bq_agent.py
+2025-11-13 23:11:07.264 [info] Discover tests for workspace name: student_04_6e211b3f1bf8 - uri: /home/student_04_6e211b3f1bf8/google-agents-for-impact/challlenge-medical-diet-navigator/food-agent/app/bq_agent.py
+2025-11-13 23:11:08.769 [info] Discover tests for workspace name: student_04_6e211b3f1bf8 - uri: /home/student_04_6e211b3f1bf8/google-agents-for-impact/challlenge-medical-diet-navigator/food-agent/app/bq_agent.py
+2025-11-13 23:11:09.912 [info] Discover tests for workspace name: student_04_6e211b3f1bf8 - uri: /home/student_04_6e211b3f1bf8/google-agents-for-impact/challlenge-medical-diet-navigator/food-agent/app/bq_agent.py
+2025-11-13 23:11:11.218 [info] Discover tests for workspace name: student_04_6e211b3f1bf8 - uri: /home/student_04_6e211b3f1bf8/google-agents-for-impact/challlenge-medical-diet-navigator/food-agent/app/agent.py
+2025-11-13 23:11:20.576 [info] Discover tests for workspace name: student_04_6e211b3f1bf8 - uri: /home/student_04_6e211b3f1bf8/google-agents-for-impact/challlenge-medical-diet-navigator/food-agent/app/agent.py
+2025-11-13 23:11:28.462 [info] Discover tests for workspace name: student_04_6e211b3f1bf8 - uri: /home/student_04_6e211b3f1bf8/google-agents-for-impact/challlenge-medical-diet-navigator/food-agent/app/bq_agent.py
+2025-11-13 23:11:33.054 [info] Discover tests for workspace name: student_04_6e211b3f1bf8 - uri: /home/student_04_6e211b3f1bf8/google-agents-for-impact/challlenge-medical-diet-navigator/food-agent/app/bq_agent.py
+2025-11-13 23:11:39.421 [info] Discover tests for workspace name: student_04_6e211b3f1bf8 - uri: /home/student_04_6e211b3f1bf8/google-agents-for-impact/challlenge-medical-diet-navigator/food-agent/app/bq_agent.py
+2025-11-13 23:11:44.943 [info] Discover tests for workspace name: student_04_6e211b3f1bf8 - uri: /home/student_04_6e211b3f1bf8/google-agents-for-impact/challlenge-medical-diet-navigator/food-agent/app/bq_agent.py
+2025-11-13 23:11:49.435 [info] Discover tests for workspace name: student_04_6e211b3f1bf8 - uri: /home/student_04_6e211b3f1bf8/google-agents-for-impact/challlenge-medical-diet-navigator/food-agent/app/bq_agent.py
+2025-11-13 23:18:29.051 [info] Discover tests for workspace name: student_04_6e211b3f1bf8 - uri: /home/student_04_6e211b3f1bf8/google-agents-for-impact/challlenge-medical-diet-navigator/food-agent/app/allergen_agent.py
+2025-11-13 23:18:39.067 [info] Discover tests for workspace name: student_04_6e211b3f1bf8 - uri: /home/student_04_6e211b3f1bf8/google-agents-for-impact/challlenge-medical-diet-navigator/food-agent/app/allergen_agent.py
+2025-11-13 23:18:41.761 [info] Discover tests for workspace name: student_04_6e211b3f1bf8 - uri: /home/student_04_6e211b3f1bf8/google-agents-for-impact/challlenge-medical-diet-navigator/food-agent/app/allergen_agent.py
+2025-11-13 23:18:47.176 [info] Discover tests for workspace name: student_04_6e211b3f1bf8 - uri: /home/student_04_6e211b3f1bf8/google-agents-for-impact/challlenge-medical-diet-navigator/food-agent/app/allergen_agent.py
+2025-11-13 23:19:00.185 [info] Discover tests for workspace name: student_04_6e211b3f1bf8 - uri: /home/student_04_6e211b3f1bf8/google-agents-for-impact/challlenge-medical-diet-navigator/food-agent/app/allergen_agent.py
+2025-11-13 23:19:03.178 [info] Discover tests for workspace name: student_04_6e211b3f1bf8 - uri: /home/student_04_6e211b3f1bf8/google-agents-for-impact/challlenge-medical-diet-navigator/food-agent/app/allergen_agent.py
+2025-11-13 23:19:07.352 [info] Discover tests for workspace name: student_04_6e211b3f1bf8 - uri: /home/student_04_6e211b3f1bf8/google-agents-for-impact/challlenge-medical-diet-navigator/food-agent/app/allergen_agent.py
+2025-11-13 23:19:14.275 [info] Discover tests for workspace name: student_04_6e211b3f1bf8 - uri: /home/student_04_6e211b3f1bf8/google-agents-for-impact/challlenge-medical-diet-navigator/food-agent/app/allergen_agent.py
+2025-11-13 23:19:17.688 [info] Discover tests for workspace name: student_04_6e211b3f1bf8 - uri: /home/student_04_6e211b3f1bf8/google-agents-for-impact/challlenge-medical-diet-navigator/food-agent/app/allergen_agent.py
+2025-11-13 23:19:28.870 [info] Discover tests for workspace name: student_04_6e211b3f1bf8 - uri: /home/student_04_6e211b3f1bf8/google-agents-for-impact/challlenge-medical-diet-navigator/food-agent/app/allergen_agent.py
+2025-11-13 23:19:34.244 [info] Discover tests for workspace name: student_04_6e211b3f1bf8 - uri: /home/student_04_6e211b3f1bf8/google-agents-for-impact/challlenge-medical-diet-navigator/food-agent/app/allergen_agent.py
+2025-11-13 23:19:40.535 [info] Discover tests for workspace name: student_04_6e211b3f1bf8 - uri: /home/student_04_6e211b3f1bf8/google-agents-for-impact/challlenge-medical-diet-navigator/food-agent/app/allergen_agent.py
+2025-11-13 23:20:36.186 [info] Discover tests for workspace name: student_04_6e211b3f1bf8 - uri: /home/student_04_6e211b3f1bf8/google-agents-for-impact/challlenge-medical-diet-navigator/food-agent/app/bq_schema.py
+2025-11-13 23:22:43.106 [info] Discover tests for workspace name: student_04_6e211b3f1bf8 - uri: /home/student_04_6e211b3f1bf8/google-agents-for-impact/challlenge-medical-diet-navigator/food-agent/app/agent.py
+2025-11-13 23:22:47.234 [info] Discover tests for workspace name: student_04_6e211b3f1bf8 - uri: /home/student_04_6e211b3f1bf8/google-agents-for-impact/challlenge-medical-diet-navigator/food-agent/app/agent.py
+2025-11-13 23:22:48.797 [info] Discover tests for workspace name: student_04_6e211b3f1bf8 - uri: /home/student_04_6e211b3f1bf8/google-agents-for-impact/challlenge-medical-diet-navigator/food-agent/app/agent.py
+2025-11-13 23:22:51.608 [info] Discover tests for workspace name: student_04_6e211b3f1bf8 - uri: /home/student_04_6e211b3f1bf8/google-agents-for-impact/challlenge-medical-diet-navigator/food-agent/app/agent.py
+2025-11-13 23:22:52.204 [info] Discover tests for workspace name: student_04_6e211b3f1bf8 - uri: /home/student_04_6e211b3f1bf8/google-agents-for-impact/challlenge-medical-diet-navigator/food-agent/app/agent.py
+2025-11-13 23:22:59.215 [info] Discover tests for workspace name: student_04_6e211b3f1bf8 - uri: /home/student_04_6e211b3f1bf8/google-agents-for-impact/challlenge-medical-diet-navigator/food-agent/app/agent.py
+2025-11-13 23:23:10.025 [info] Discover tests for workspace name: student_04_6e211b3f1bf8 - uri: /home/student_04_6e211b3f1bf8/google-agents-for-impact/challlenge-medical-diet-navigator/food-agent/app/agent.py
+2025-11-13 23:24:11.427 [info] Discover tests for workspace name: student_04_6e211b3f1bf8 - uri: /home/student_04_6e211b3f1bf8/google-agents-for-impact/challlenge-medical-diet-navigator/food-agent/app/agent.py
+2025-11-13 23:24:20.394 [info] Discover tests for workspace name: student_04_6e211b3f1bf8 - uri: /home/student_04_6e211b3f1bf8/google-agents-for-impact/challlenge-medical-diet-navigator/food-agent/app/agent.py
